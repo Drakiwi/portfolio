@@ -1,0 +1,4 @@
+/data/admin.php
+/data/projects.php
+/uploads/*
+!/uploads/.htaccess

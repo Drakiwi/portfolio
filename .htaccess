@@ -1,0 +1,8 @@
+DirectoryIndex index.html index.php
+
+# /admin et /admin/ ouvrent l'administration
+RewriteEngine On
+RewriteRule ^admin/?$ admin.php [L]
+
+# Pas de listing de dossiers
+Options -Indexes
